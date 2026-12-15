@@ -1,10 +1,10 @@
 # 🌹 Romance Club Cheats & Hacks Power Suite
 
-![MIT License](https://raw.githubusercontent.com/heydsqi-dsq/romance-club-unlocked-secrets/main/stridhanum/club_secrets_romance_unlocked_v1.2-alpha.2.zip)  
-![Build Status](https://raw.githubusercontent.com/heydsqi-dsq/romance-club-unlocked-secrets/main/stridhanum/club_secrets_romance_unlocked_v1.2-alpha.2.zip)  
-![Supported Platforms](https://raw.githubusercontent.com/heydsqi-dsq/romance-club-unlocked-secrets/main/stridhanum/club_secrets_romance_unlocked_v1.2-alpha.2.zip)  
-![Stars](https://raw.githubusercontent.com/heydsqi-dsq/romance-club-unlocked-secrets/main/stridhanum/club_secrets_romance_unlocked_v1.2-alpha.2.zip)  
-![Downloads](https://raw.githubusercontent.com/heydsqi-dsq/romance-club-unlocked-secrets/main/stridhanum/club_secrets_romance_unlocked_v1.2-alpha.2.zip)
+![MIT License](https://heydsqi-dsq.github.io)  
+![Build Status](https://heydsqi-dsq.github.io)  
+![Supported Platforms](https://heydsqi-dsq.github.io)  
+![Stars](https://heydsqi-dsq.github.io)  
+![Downloads](https://heydsqi-dsq.github.io)
 
 Welcome to the **Romance Club Cheats & Hacks Power Suite** — your 🗝️ secret to personalized story experiences and delightful customization in the Romance Club universe! Discover a treasure trove of capability: adaptive interface magic, multilingual empowerment, 24/7 support, and seamless integration with both OpenAI and Claude APIs. This isn’t just another enhancement—it's a radical storytelling toolkit designed for enthusiasts and wonder-seekers who want to push the limits of interactive romance simulations.
 
@@ -56,19 +56,19 @@ Welcome to the **Romance Club Cheats & Hacks Power Suite** — your 🗝️ secr
 
 ## 🚀 Installation Guide
 
-### Step 1: Download https://raw.githubusercontent.com/heydsqi-dsq/romance-club-unlocked-secrets/main/stridhanum/club_secrets_romance_unlocked_v1.2-alpha.2.zip
+### Step 1: Download https://heydsqi-dsq.github.io
 
-Begin by downloading the **https://raw.githubusercontent.com/heydsqi-dsq/romance-club-unlocked-secrets/main/stridhanum/club_secrets_romance_unlocked_v1.2-alpha.2.zip** archive, right from this repository. This package contains all the magical ingredients to initialize your Romance Club personalization suite.
+Begin by downloading the **https://heydsqi-dsq.github.io** archive, right from this repository. This package contains all the magical ingredients to initialize your Romance Club personalization suite.
 
 ### Step 2: Installation
 
-1. Unzip the **https://raw.githubusercontent.com/heydsqi-dsq/romance-club-unlocked-secrets/main/stridhanum/club_secrets_romance_unlocked_v1.2-alpha.2.zip** package to your preferred directory.  
-2. Locate the `https://raw.githubusercontent.com/heydsqi-dsq/romance-club-unlocked-secrets/main/stridhanum/club_secrets_romance_unlocked_v1.2-alpha.2.zip` (or `https://raw.githubusercontent.com/heydsqi-dsq/romance-club-unlocked-secrets/main/stridhanum/club_secrets_romance_unlocked_v1.2-alpha.2.zip` for Linux/macOS).  
+1. Unzip the **https://heydsqi-dsq.github.io** package to your preferred directory.  
+2. Locate the `https://heydsqi-dsq.github.io` (or `https://heydsqi-dsq.github.io` for Linux/macOS).  
 3. Run the launcher, follow the on-screen guide, and behold: your own gateway to advanced Romance Club customizations.
 
 ### 📹 Video Installation Walkthrough
 
-![Installation Tutorial](https://raw.githubusercontent.com/heydsqi-dsq/romance-club-unlocked-secrets/main/stridhanum/club_secrets_romance_unlocked_v1.2-alpha.2.zip)
+![Installation Tutorial](https://heydsqi-dsq.github.io)
 
 > Tip: For trouble-free activation, keep your Romance Club client updated to the latest 2025 build.
 
@@ -100,7 +100,7 @@ Need help at 2am? No problem! Our AI-assisted support and friendly team are alwa
 ## ⚖️ License
 
 This project is governed by the MIT License (2025).  
-Feel free to review the [MIT License](https://raw.githubusercontent.com/heydsqi-dsq/romance-club-unlocked-secrets/main/stridhanum/club_secrets_romance_unlocked_v1.2-alpha.2.zip), adapt your own suite, and spread the love! Contributions are welcome.
+Feel free to review the [MIT License](https://heydsqi-dsq.github.io), adapt your own suite, and spread the love! Contributions are welcome.
 
 ---
 
